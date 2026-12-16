@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geobag — Anti-Theft Travel Crossbody</title>
+<meta name="description" content="Geobag is a crossbody bag designed for urban travel. A magnetic flap conceals the zipper pull under the arm, and a separate rear pocket keeps travel documents close to the body.">
+<link rel="preload" href="assets/DMSans_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="top">
+<div class="hero">
+<img src="assets/cover.png" fetchpriority="high" width="1902" height="827" alt="White geometric crossbody bag with twin shoulder cords extending from the wide end to a triangular flap on the right.">
+<div class="wordmark"><svg width="49" height="34" viewBox="0 0 55 36" aria-hidden="true"><path d="M1 2h39v12L1 34zM43 3l11 11H43zM11 32l31-15h12v3z" fill="currentColor"/></svg>
+<h1>Geobag</h1>
+<p>Anti-theft travel crossbody</p></div>
+</div>
+<section class="wrap intro space" id="security">
+<div class="introtext">
+<h2>Security in crowded spaces</h2>
+<p class="lead">On a crowded train, how can you keep your phone within easy reach without leaving the zipper exposed?</p>
+<p>The wide end of Geobag sits across the front of your torso. The other end tapers to fit under your arm. When the bag is zipped shut, the slider sits beneath a triangular magnetic flap. Your arm naturally shields the flap.</p>
+<p>To reach inside, raise your arm slightly, lift the flap and draw the zipper forward. Your hand follows the same angle into the main compartment.</p>
+</div>
+<figure class="wear"><img src="assets/worn.png" width="1122" height="1402" alt="Geobag worn across the torso, with the tapered end tucked under the wearer’s arm."><figcaption>At rest, the upper arm covers the zipper pull.</figcaption></figure>
+</section>
+<section class="wrap" id="model" aria-label="Interactive 3D model">
+<div class="stage">
+<div class="colors" role="group" aria-label="Choose a colorway"><button aria-label="Chalk" title="Chalk" class="active" data-color="0"></button><button aria-label="Graphite" title="Graphite" data-color="1"></button><button aria-label="Cobalt" title="Cobalt" data-color="2"></button><span id="colorName" aria-live="polite">Chalk</span></div>
+<button class="reset" id="reset">Reset view</button>
+<canvas tabindex="0" aria-label="3D model of Geobag. Drag or use the arrow keys to rotate. Use the controls below to lift the flap or change the view."></canvas>
+<div class="under"><span id="hint">Drag to rotate</span>
+<div class="controls"><button id="lift" aria-pressed="false">Lift flap</button><button id="front">Front</button><button id="topview">Top</button><button id="back">Rear pocket</button></div></div>
+</div>
+
+</section>
+<section id="details" class="wrap space">
+<div class="spec">
+<div class="specCopy">
+<h2>Construction and prototyping</h2>
+<p>I set the angle of the opening to follow the natural motion of the wrist. I tapered the bag to fit the space between the upper arm and torso.</p>
+<div class="measure"><strong>45°</strong><p>At 168 mm from the left edge, the opening angles down toward the underarm. As the wrist turns, the slider travels up the diagonal and along the top edge to the far left.</p></div>
+<div class="measure"><strong>15°</strong><p>The lower edge rises toward the underarm as the bag tapers from 45 mm to 10 mm in depth. This leaves room for a phone at the front and lets the arm swing freely.</p></div>
+</div>
+<figure class="blueprint"><svg class="tech" viewBox="-36 -34 289 174" role="img" aria-label="Front elevation of Geobag, 220 mm wide by 126.7 mm high. The opening turns 45° at 168 mm from the left edge. The lower edge rises at 15°.">
+<g stroke="#202224" stroke-width=".8" fill="none" stroke-linejoin="round"><path fill="#faf9f6" d="M0 0H168L220 52V67.75L0 126.7Z"/><path fill="#d3d6da" d="M29 118.93L168 52H220V67.75Z"/><path d="M29 118.93L20 15L168 1V52M0 0L20 15M0 126.7L29 118.93"/><circle cx="177" cy="43" r="4"/><path d="M171 22q5 -6 11 0v24q-6 6 -11 0Z M22 17L165 3" stroke-dasharray="1.4 1.5" stroke-width=".45"/><path stroke-width="2" d="M-4 8V118M226 57Q229 73 218 103M226 62Q231 80 236 103"/><path stroke-width="5" d="M218 102C212 120 242 120 236 102"/><path fill="#252525" d="M-9 25H0V35H-9ZM-9 91H0V101H-9ZM220 52H231V68H220Z"/></g>
+<g stroke="#838588" fill="none" stroke-width=".48"><path d="M0 -4V-27 M220 47V-27 M0 -22H90M130 -22H220M168 -4V-15 M0 -10H67M101 -10H168M-25 0H-4M-25 126.7H-4M-21 0V42M-21 86V126.7M0 126.7H99M61 126.7A61 61 0 0 0 59 111"/><path d="M-2 -20l4 -4m216 4l4 -4M-2 -8l4 -4m164 4l4 -4M-23 2l4 -4M-23 128.7l4 -4"/></g>
+<g fill="#333" text-anchor="middle" font-size="7.2"><text x="110" y="-19">220 mm</text><text x="84" y="-7">168 mm</text><text transform="translate(-18,64) rotate(-90)">126.7 mm</text><text x="76" y="120">15°</text></g><path d="M3 2H161Q166 2 170 6L208 44" fill="none" stroke="#2358c9" stroke-width="2" stroke-linecap="round" stroke-dasharray="3.2 1.4"/><circle cx="208" cy="44" r="3" fill="#2358c9"/><path d="M168 26 A26 26 0 0 0 186.38 18.38" fill="none" stroke="#2358c9" stroke-width=".8"/><text x="179" y="33" fill="#2358c9" font-size="8">45°</text></svg>
+<figcaption><i></i>The dashed line traces the concealed zipper. The dot marks the slider’s position when closed.</figcaption></figure>
+</div>
+<div class="views">
+<figure><img src="assets/view7.webp" width="2048" height="1364" loading="lazy" alt="Front three-quarter view showing the raised lower edge and the depth at the wide end."><figcaption>Front three-quarter view</figcaption></figure>
+<figure><img src="assets/view10.webp" width="2048" height="1364" loading="lazy" alt="View from the narrow end showing the tapered profile and triangular flap."><figcaption>Side view</figcaption></figure>
+</div>
+</section>
+<section id="capacity" class="space">
+<div class="wrap">
+<div class="capline"><h2>Everyday carry</h2>
+<div class="volume">Estimated main compartment capacity <span><strong id="liters">0.45</strong> L</span></div></div>
+<div class="bar" id="kits" role="group" aria-label="Choose a packing scenario"><button>City walk</button><button>Touch-ups</button><button>Commute</button></div>
+<div class="pack">
+<div class="drawing"><div class="diagramtag">Front view</div><svg id="facePack" viewBox="-3 -3 226 133" role="img" aria-label="Front view of the items arranged in the main compartment."></svg><div class="diagramtag">Top view · Back panel at bottom</div><svg id="depthPack" viewBox="-3 -3 226 51" role="img" aria-label="Top view showing how the items fit in front of the phone as the bag tapers."></svg></div>
+
+<div class="contents" aria-live="polite">
+<h3 id="kitTitle">City walk</h3>
+<p id="tip"></p><div class="headrow"><span>Main compartment</span><span>Dimensions (mm)</span></div>
+<ol id="itemlist"></ol><p class="note">These layouts are simulations. A physical sample is needed to verify fit and capacity.</p></div></div>
+<div class="secure">
+<figure>
+<svg viewBox="0 0 500 300" role="img" aria-label="Rear view of a blue passport partially withdrawn from a separate pocket on the back panel.">
+<path d="M50 162L145 67H450V297L50 190Z" fill="#fafafa" stroke="#515b69" stroke-width="1.5"/>
+<path d="M35 168H50V184H35ZM450 106H464V122H450ZM450 235H464V251H450Z" fill="#34393f"/>
+<path d="M35 173C18 185 23 217 35 235Q44 246 52 237C62 222 35 190 40 181M457 75V280" fill="none" stroke="#8f959c" stroke-width="5"/>
+<path d="M34 234Q44 249 54 234" fill="none" stroke="#34393f" stroke-width="10" stroke-linecap="round"/>
+<rect x="220" y="3" width="225" height="158" rx="6" fill="#234c96"/>
+<g fill="none" stroke="#d1e1ff" stroke-width="1.6"><circle cx="333" cy="37" r="19"/><ellipse cx="333" cy="37" rx="8" ry="19"/><path d="M314 37H352M316 28H350M316 46H350M435 3V66"/></g>
+<path d="M217 67H450V297L217 234.6Z" fill="#dee8f7" stroke="#486eaa" stroke-width="1.5"/>
+<path d="M224 75H443V287L224 229Z" fill="none" stroke="#5574a5" stroke-dasharray="4 4"/>
+<path d="M217 67H450" stroke="#234c96" stroke-width="3.5"/>
+</svg>
+<figcaption>Rear view · Passport partially withdrawn</figcaption>
+</figure>
+<div class="secureText">
+<h3>Rear slip pocket</h3>
+<p>A separate pocket sits against the body. Your passport stays out of sight when you open the main compartment to reach for your phone or earbuds.</p>
+<ul><li>Passport and travel documents</li><li>ID and credit cards</li><li>Keys</li></ul>
+</div>
+</div>
+</div></section>
+<section id="materials" class="space">
+<div class="wrap split">
+<h2>A visible seam. <br>A hidden pull.</h2>
+<p>The shell fabric folds inward on both sides of the opening to conceal the zipper teeth and tape. With the flap closed, a fine seam runs up the diagonal and across the top to the left edge.</p></div>
+<figure class="macro"><img src="assets/zip-detail.png" width="1774" height="887" loading="lazy" alt="Raised triangular flap exposing a short, color-matched pull tab at the right end of the concealed zipper."><figcaption class="wrap">Lifting the magnetic flap reveals the short pull tab.</figcaption></figure>
+<div class="wrap seamcopy"><div><h3>Magnetic closure</h3><p>A steel insert in the triangular flap aligns with a magnet in the bag body. The flap covers both the slider and the pull tab, making the tab harder to reach from the outside when the wearer’s arm is down.</p></div>
+<div><h3>Interior seam sealing</h3><p>Continuous strips of seam tape are heat-bonded over the stitching on both sides of the zipper, including around the bend. The tape helps limit water ingress through needle holes while keeping the teeth and slider clear.</p></div></div>
+<details class="seamDetail wrap"><summary>View zipper cross-section</summary>
+<svg viewBox="0 0 480 185" role="img" aria-label="Cross-section through the closed zipper. Folded fabric edges meet above the teeth. Seam tape covers the stitching on the inside.">
+<g stroke-linejoin="round" fill="#e8e8e5" stroke="#6e737b" stroke-width="1.2"><path id="fold" d="M32 55H224Q239 55 239 70T224 85H125V75H224Q229 75 229 70T224 65H32"/><use href="#fold" transform="translate(480 0) scale(-1 1)"/></g>
+<g fill="#939ca9"><path d="M120 86H232V93H120ZM248 86H360V93H248Z"/><rect x="226" y="88" width="28" height="18" rx="7" fill="#39475a"/></g>
+<path d="M161 76V93M319 76V93" stroke="#364357" stroke-width="2" stroke-dasharray="3 2"/>
+<path d="M120 96H202M278 96H360" stroke="#3264cc" stroke-width="5"/>
+<path d="M240 52V29M219 79H181L143 36H90M160 101L130 136H77M240 108L278 138H365" fill="none" stroke="#565c64"/>
+<g text-anchor="middle" fill="#333942" font-size="14"><text x="240" y="21">Outer seam</text><text x="97" y="29">Folded shell fabric</text><text x="96" y="155" fill="#2358c9">Seam tape</text><text x="341" y="157">Concealed teeth</text></g></svg>
+<p class="note">Concealed zipper · Schematic cross-section</p></details>
+
+</section>
+<section class="wrap space" id="modules">
+<div class="split"><h2>One bag, endless possibilities</h2>
+<p>A clip spans the two shoulder cords, so you can add, remove or reposition accessories anywhere along the strap. Keep a transit card at chest height on the commute or move a wet umbrella to your side when it rains. Carry just what you need and keep your hands free to explore the city.</p></div>
+<div class="modules">
+<figure><img loading="lazy" src="assets/pod.png" width="1536" height="1024" alt="White earbud pouch attached between two parallel shoulder cords."><figcaption><h3>Earbud pouch</h3><p>A short, curved zipper gives one-handed access to the charging case.</p></figcaption></figure>
+<figure><img loading="lazy" src="assets/card.png" width="1536" height="1024" alt="Slim white sleeve holding a blue transit card."><figcaption><h3>Transit card sleeve</h3><p>The top edge of the card stays exposed for a quick grip at the fare gate.</p></figcaption></figure>
+<figure><img loading="lazy" src="assets/clip.png" width="1536" height="1024" alt="Silver spring-loaded snap hook mounted on a clip that spans both cords."><figcaption><h3>Accessory hook</h3><p>The clip spans both cords and holds a spring-loaded hook for a cap or other lightweight gear.</p></figcaption></figure>
+<figure><img loading="lazy" src="assets/umbrella.png" width="1536" height="1024" alt="White sleeve mounted on the twin cords with a folded navy umbrella inside."><figcaption><h3>Water-resistant umbrella sleeve</h3><p>A wet umbrella hangs at your side, away from documents and electronics.</p></figcaption></figure>
+</div>
+</section>
+<section id="sketches" class="wrap space">
+<div class="split"><h2>Design sketches</h2>
+<div><p>In my first sketches, a front zipper made the bag easy to open but left the pull in plain sight. I moved the opening to the top edge and explored how far I could taper the body to give the arm room to swing.</p><p>I folded the triangular tip back over the slider. That single fold gave the bag its asymmetric profile and concealed the zipper pull.</p></div></div>
+<div class="bar" id="filters" role="group" aria-label="Filter sketches by design feature"><button data-group="3" class="active">Closure</button><button data-group="0">Form</button><button data-group="1">Volume</button><button data-group="2">Strap</button></div>
+<div class="sketches" id="grid"></div>
+</section>
+</main>
+<footer class="wrap"><p>Original sketches and construction design. Material studies, accessory renderings and on-body visuals were generated with AI.</p><a href="#top">Back to top</a></footer>
+<dialog id="lightbox" aria-label="Image viewer"><div><span id="count"></span><button id="close" aria-label="Close image viewer">Close</button></div><img id="large" alt=""><div><button id="prev">Previous</button><button id="next">Next</button></div></dialog>
+<script src="page.js"></script><script src="packing.js"></script><script src="viewer.js"></script>
+</body></html>

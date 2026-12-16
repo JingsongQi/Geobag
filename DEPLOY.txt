@@ -1,0 +1,19 @@
+﻿Geobag | GitHub Pages 部署说明
+
+这是英文版静态网站，无需安装依赖或运行构建命令。
+
+1. 先解压 ZIP。在 GitHub 新建一个空仓库，例如 geobag。请先确认图片、草图和模型可以公开访问。
+2. 选择上传文件，把解压后的全部内容拖进仓库，保留 assets 文件夹结构，提交到 main 分支。打开仓库时应能直接看到 index.html 和 assets，不要上传 ZIP 或多套一层文件夹。
+3. 打开仓库的 Settings → Pages。在 Build and deployment 下将 Source 设为 Deploy from a branch，选择 main 和 / (root)，点击 Save。
+4. 等部署完成后，点击 Pages 中的 Visit site。项目网址通常是 https://用户名.github.io/geobag/，最后一段以实际仓库名为准。
+5. 试一下 Lift flap、Commute 和草图放大。若有资源加载失败，请核对 assets 里的文件名、大小写和目录结构，特别是 assets/Geobag.glb。
+
+如果已有静态作品集网站，可将网页文件和 assets 一起放入发布目录下的 geobag/ 文件夹，再从作品集链接到 geobag/。请保留现有作品集的首页和发布设置。
+
+可选的本地预览
+在解压后包含 index.html 的文件夹打开终端，运行 python3 -m http.server 8000 --bind 127.0.0.1（Windows 可将 python3 换成 py）。用浏览器打开 http://127.0.0.1:8000/ 。直接双击 index.html 时，浏览器可能阻止载入三维模型。按 Ctrl+C 停止预览。
+
+文件说明
+.nojekyll 用于直接发布静态文件。assets/OFL.txt 是 DM Sans 字体许可。此部署说明无需上传。
+GitHub 官方指南
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
